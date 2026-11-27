@@ -11,7 +11,7 @@ def images(path):
     targets={n.get('Id'):n.get('Target') for n in rels}
     doc=E.fromstring(z.read('word/document.xml'))
     return [z.read('word/'+targets[n]) for n in doc.xpath('//a:blip/@r:embed',namespaces=ns)]
-original=images(before);current=images(base/'КП_Привалихин_Черновик (07.11.2026).docx')
+original=images(before);current=images(base/'02.docx')
 assert len(original)==29 and len(current)==27,(len(original),len(current))
 folder=base/'assets/body-before-revision';folder.mkdir(exist_ok=True)
 changed=[]

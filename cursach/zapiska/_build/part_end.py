@@ -181,11 +181,13 @@ import shutil
 temp_output=Path(os.environ['TEMP'])/'codex-course-original-assets'/'revised.docx'
 D.save(temp_output)
 try:
-    shutil.copyfile(temp_output,OUT)
+    with OUT.open('xb') as target, temp_output.open('rb') as source:
+        shutil.copyfileobj(source, target)
 except PermissionError:
     OUT=BASE/'Обновлённые схемы'/OUT.name
     OUT.parent.mkdir(exist_ok=True)
-    shutil.copyfile(temp_output,OUT)
+    with OUT.open('xb') as target, temp_output.open('rb') as source:
+        shutil.copyfileobj(source, target)
 (BASE/'_build'/'source-assets-manifest.json').write_text(json.dumps({'output':str(OUT),'illustrations':IMAGE_MANIFEST,'schema_source':'Optimization-Methods/laba_2/diagrams/Bd','tables':17,'columns':143,'relationships':25},ensure_ascii=False,indent=2),encoding='utf-8')
 (BASE/'_build'/'page-plan.json').write_text(json.dumps({'pages':PAGES,'headings':HEADINGS,'figures':FIG,'tables':TABLE,'models':len(models)},ensure_ascii=False,indent=2),encoding='utf-8')
 print(json.dumps({'output':str(OUT),'planned_pages':PAGE,'figures':FIG,'tables':TABLE,'dictionary_tables':len(models),'headings':len(HEADINGS)},ensure_ascii=False))

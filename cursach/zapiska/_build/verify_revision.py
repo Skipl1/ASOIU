@@ -4,7 +4,7 @@ from lxml import etree as E
 sys.path.insert(0,str(Path(os.environ['TEMP'])/'codex-pdf-review-deps'))
 import pymupdf
 root=Path(__file__).resolve().parents[3]
-out=root/'cursach/zapiska/КП_Привалихин_Черновик (07.11.2026).docx'
+out=root/'cursach/zapiska/02.docx'
 qa=Path(sys.argv[1]);pdf=pymupdf.open(next(qa.glob('*.pdf')))
 ns={'w':'http://schemas.openxmlformats.org/wordprocessingml/2006/main'}
 z=zipfile.ZipFile(out);xml=E.fromstring(z.read('word/document.xml'));styles=E.fromstring(z.read('word/styles.xml'))

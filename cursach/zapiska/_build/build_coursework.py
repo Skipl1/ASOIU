@@ -14,7 +14,11 @@ from docx.oxml.ns import qn
 
 BASE=Path(__file__).resolve().parents[1]
 REPO=BASE.parents[1]
-OUT=BASE/'КП_Привалихин_Черновик (07.11.2026).docx'
+latest_version = max(
+    (int(path.stem) for path in BASE.glob('*.docx') if re.fullmatch(r'[0-9]+', path.stem)),
+    default=0,
+)
+OUT = BASE / f'{latest_version + 1:02d}.docx'
 ASSETS=BASE/'assets'
 TOPIC='Предпроектное обследование объекта автоматизации и основные проектные решения для интеллектуальной системы генерации персонализированных рецептов спортивного питания'
 D=Document()

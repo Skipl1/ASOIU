@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АС ГРСН - ошибка генерации</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="errors.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">АС</div><div><strong>АС ГРСН</strong><span>Макеты интерфейсов</span></div></div>
+      <nav class="nav">
+        <a href="profile.html">Профиль</a>
+        <a href="restrictions.html">Запреты</a>
+        <a href="ingredients.html">Ингредиенты</a>
+        <a class="active" href="generate.html">Генерация</a>
+        <a href="history.html">История</a>
+        <a href="reports.html">Отчёты</a>
+        <a href="analysis.html">Анализ</a>
+        <a href="admin.html">Администрирование</a>
+      </nav>
+      <div class="sidebar-footer">Рецепт создаётся по цели и доступным ингредиентам, затем проверяется по БЖУ, калориям и запретам.</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h1>Генерация рецепта</h1>
+          <p>Формирование вариантов с последующей проверкой пищевой ценности и запретов.</p>
+        </div>
+        <div class="top-actions">
+          <button class="btn">Сохранить черновик</button>
+          <button class="btn primary">Сгенерировать</button>
+        </div>
+      </header>
+
+      <section class="split">
+        <div class="layout">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>1. Параметры генерации</h2>
+              <span>Запрос генерации</span>
+            </div>
+            <div class="panel-body">
+              <div class="form">
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="goal">Фитнес-ориентир</label>
+                    <select id="goal">
+                      <option>Набор мышечной массы</option>
+                      <option>Снижение веса</option>
+                      <option selected>Поддержание формы</option>
+                      <option>Повышение выносливости</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="variants">Количество вариантов</label>
+                    <select id="variants">
+                      <option>Один вариант</option>
+                      <option>Два варианта</option>
+                      <option>Три варианта</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="meal-type">Приём пищи</label>
+                    <select id="meal-type">
+                      <option selected>Обед</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="meal">Сколько суточной нормы калорий занимает блюдо</label>
+                    <select id="meal">
+                      <option selected>Обед — 35 % суточной нормы</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="difficulty">Сложность</label>
+                    <select id="difficulty">
+                      <option>Низкая</option>
+                      <option>Средняя</option>
+                      <option>Высокая</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="comment">Дополнительные пожелания</label>
+                  <textarea id="comment" placeholder="описание пожеланий к рецепту"></textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2>2. Результат генерации</h2>
+            <span class="status bad">рецепт не сформирован</span>
+          </div>
+          <div class="panel-body error-result">
+            <div class="message-box error" role="alert">
+              <strong>Рецепт не сформирован: доступных ингредиентов недостаточно с учётом запретов</strong>
+              <ul>
+                <li>После применения запретов допустимо ингредиентов: 2 (нужно не менее 3)</li>
+              </ul>
+            </div>
+            <div>
+              <strong>Рекомендуемые ингредиенты для допустимого рецепта:</strong>
+              <div class="pill-row">
+                <span class="tag green">Куриная грудка</span>
+                <span class="tag green">Рис белый</span>
+                <span class="tag green">Творог</span>
+              </div>
+            </div>
+            <div class="message-box info">
+              <strong>Что можно сделать</strong>
+              <ul>
+                <li>Добавьте в набор доступных ингредиентов рекомендованные продукты</li>
+                <li>Выберите другой набор доступных ингредиентов</li>
+                <li>Измените фитнес-цель или долю суточной нормы</li>
+              </ul>
+              <div class="pill-row">
+                <a class="btn small" href="ingredients.html">Изменить набор ингредиентов</a>
+                <a class="btn small" href="profile.html">Изменить цель</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АС ГРСН - ошибка входа</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="errors.css">
+</head>
+<body>
+  <main class="auth-page compact">
+    <section class="auth-panel">
+      <div class="brand">
+        <div class="brand-mark">АС</div>
+        <div>
+          <strong>АС ГРСН</strong>
+          <span>Спортивное питание</span>
+        </div>
+      </div>
+
+      <h1>Вход в систему</h1>
+      <p>Доступ к генерации рецептов, истории и отчётам.</p>
+
+      <div class="message-box error alternate-error auth-feedback" id="wrong-password" role="alert">
+        Неверный e-mail или пароль. Осталось попыток: 4
+      </div>
+      <div class="message-box error alternate-error auth-feedback" id="locked" role="alert">
+        Превышено число попыток входа (5). Вход заблокирован на 15 минут
+      </div>
+      <div class="message-box error alternate-error auth-feedback" id="blocked" role="alert">
+        Учётная запись заблокирована администратором
+      </div>
+      <div class="message-box warn alternate-error auth-feedback" id="expired">
+        Сессия завершена. Войдите снова
+      </div>
+      <div class="message-box error default-error auth-feedback" role="alert">Неверный e-mail или пароль</div>
+
+      <div class="form">
+        <div class="field">
+          <label for="email">Электронная почта</label>
+          <input id="email" type="email" value="user@example.com" readonly>
+        </div>
+        <div class="field">
+          <label for="password">Пароль</label>
+          <input id="password" type="password" value="demo2026" readonly>
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox" checked>
+          <span>Запомнить устройство</span>
+        </label>
+        <button class="btn primary" type="button">Войти</button>
+        <a class="btn" href="register.html">Создать учётную запись</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+.message-box.error {
+  border-color: #7a2e35;
+  background: var(--red-soft);
+  color: #ffc9c9;
+}
+
+.message-box.warn {
+  border-color: #6b5320;
+  background: var(--amber-soft);
+  color: #ffe2a8;
+}
+
+.message-box.info {
+  border-color: #2c4475;
+  background: var(--blue-soft);
+  color: #c9d9ff;
+}
+
+.message-box ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.auth-feedback {
+  margin-bottom: 14px;
+}
+
+.field-hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.alternate-error:not(:target),
+.alternate-error:target ~ .default-error {
+  display: none;
+}
+
+.error-result {
+  display: grid;
+  gap: 16px;
+}
+
+.error-result .pill-row {
+  margin-top: 12px;
+}
+
+.error-toast {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 50;
+  max-width: min(420px, calc(100vw - 36px));
+  padding: 12px 14px;
+  border: 1px solid #7a2e35;
+  border-radius: 6px;
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}

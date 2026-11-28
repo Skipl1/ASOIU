@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АС ГРСН - ошибка формирования отчёта</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="errors.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">АС</div><div><strong>АС ГРСН</strong><span>Макеты интерфейсов</span></div></div>
+      <nav class="nav">
+        <a href="profile.html">Профиль</a>
+        <a href="restrictions.html">Запреты</a>
+        <a href="ingredients.html">Ингредиенты</a>
+        <a href="generate.html">Генерация</a>
+        <a href="history.html">История</a>
+        <a class="active" href="reports.html">Отчёты</a>
+        <a href="analysis.html">Анализ</a>
+        <a href="admin.html">Администрирование</a>
+      </nav>
+      <div class="sidebar-footer">Отчёты собираются по истории рецептов за выбранный период.</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="page-title">
+          <h1>Отчёты о пищевой ценности</h1>
+          <p>Выборочная выгрузка за указанный интервал.</p>
+        </div>
+        <div class="top-actions">
+          <button class="btn">PDF</button>
+          <button class="btn">XLSX</button>
+          <button class="btn primary">Сформировать</button>
+        </div>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Параметры отчёта</h2>
+          <span>Отчёт о пищевой ценности</span>
+        </div>
+        <div class="panel-body">
+          <div class="form-grid">
+            <div class="field"><label for="date-start">Начало периода</label><input id="date-start" type="date" value="2026-11-20"></div>
+            <div class="field"><label for="date-end">Конец периода</label><input id="date-end" type="date" value="2026-11-15"></div>
+            <div class="field"><label for="format">Формат</label><select id="format"><option selected>PDF</option><option>XLSX</option><option>CSV</option></select></div>
+            <div class="field"><label for="goal">Цель</label><select id="goal"><option selected>Все цели</option><option>Набор массы</option><option>Поддержание</option></select></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <div class="error-toast" role="alert">Проверьте период: дата начала должна быть не позже даты окончания</div>
+</body>
+</html>

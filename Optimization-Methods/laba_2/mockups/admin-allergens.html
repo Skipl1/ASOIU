@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АС ГРСН - редактирование аллергена</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin-dictionaries.css">
+</head>
+<body>
+  <main class="main dictionary-mockup">
+    <header class="dictionary-brand">
+      <div class="brand"><div class="brand-mark">АС</div><strong>АС ГРСН</strong></div>
+      <h1>Модуль администрирования</h1>
+    </header>
+    <nav class="tabs" aria-label="Вкладки администрирования">
+      <a class="tab" href="admin.html">Пользователи</a>
+      <a class="tab" href="admin-ingredient.html">Ингредиенты</a>
+      <a class="tab" href="admin-categories.html">Категории</a>
+      <a class="tab active" href="admin-allergens.html" aria-current="page">Аллергены</a>
+    </nav>
+    <section class="dictionary-screen dictionary-grid">
+      <section class="panel">
+        <div class="panel-header"><h2>Справочник аллергенов</h2></div>
+        <div class="panel-body table-wrap">
+          <table>
+            <thead><tr><th scope="col">Код</th><th scope="col">Наименование</th><th scope="col">Синонимы</th><th scope="col">Действия</th></tr></thead>
+            <tbody>
+              <tr class="selected"><td>allergen_fish</td><td>Рыба</td><td>морская рыба, рыбные продукты</td><td><div class="dictionary-actions"><button type="button" class="btn small">Изменить</button><button type="button" class="btn small">Удалить</button></div></td></tr>
+              <tr><td>allergen_soy</td><td>Соя</td><td>соевый белок, соевый</td><td><div class="dictionary-actions"><button type="button" class="btn small">Изменить</button><button type="button" class="btn small">Удалить</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="panel-header"><h2>Редактирование</h2><span>Аллерген</span></div>
+        <div class="panel-body form">
+          <div class="form-grid">
+            <div class="field"><label for="dict-name">Наименование</label><input id="dict-name" value="Рыба"></div>
+            <div class="field"><label for="dict-code">Код</label><input id="dict-code" value="allergen_fish"></div>
+          </div>
+          <div class="field"><label for="dict-description">Описание</label><textarea id="dict-description">Рыба и продукты её переработки</textarea></div>
+          <div class="field"><label for="dict-synonyms">Синонимы для нормализации</label><input id="dict-synonyms" value="морская рыба, рыбные продукты"></div>
+          <div class="dictionary-actions"><button class="btn primary" type="button">Сохранить</button><button class="btn" type="button">Отмена</button></div>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

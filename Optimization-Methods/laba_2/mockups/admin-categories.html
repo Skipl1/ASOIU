@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АС ГРСН - редактирование категории</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="admin-dictionaries.css">
+</head>
+<body>
+  <main class="main dictionary-mockup">
+    <header class="dictionary-brand">
+      <div class="brand"><div class="brand-mark">АС</div><strong>АС ГРСН</strong></div>
+      <h1>Модуль администрирования</h1>
+    </header>
+    <nav class="tabs" aria-label="Вкладки администрирования">
+      <a class="tab" href="admin.html">Пользователи</a>
+      <a class="tab" href="admin-ingredient.html">Ингредиенты</a>
+      <a class="tab active" href="admin-categories.html" aria-current="page">Категории</a>
+      <a class="tab" href="admin-allergens.html">Аллергены</a>
+    </nav>
+    <section class="dictionary-screen dictionary-grid">
+      <section class="panel">
+        <div class="panel-header"><h2>Справочник категорий ингредиентов</h2></div>
+        <div class="panel-body table-wrap">
+          <table>
+            <thead><tr><th scope="col">Код</th><th scope="col">Наименование</th><th scope="col">Ингредиентов</th><th scope="col">Действия</th></tr></thead>
+            <tbody>
+              <tr class="selected"><td>cat_grains</td><td>Крупы и зерновые</td><td>10</td><td><div class="dictionary-actions"><button type="button" class="btn small">Изменить</button><button type="button" class="btn small">Удалить</button></div></td></tr>
+              <tr><td>cat_protein</td><td>Белковые продукты</td><td>20</td><td><div class="dictionary-actions"><button type="button" class="btn small">Изменить</button><button type="button" class="btn small">Удалить</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="panel">
+        <div class="panel-header"><h2>Редактирование</h2><span>Категория</span></div>
+        <div class="panel-body form">
+          <div class="form-grid">
+            <div class="field"><label for="dict-name">Наименование</label><input id="dict-name" value="Крупы и зерновые"></div>
+            <div class="field"><label for="dict-code">Код</label><input id="dict-code" value="cat_grains"></div>
+          </div>
+          <div class="field"><label for="dict-description">Описание</label><textarea id="dict-description">Крупы, макаронные изделия, хлебцы, злаки</textarea></div>
+          <div class="dictionary-actions"><button class="btn primary" type="button">Сохранить</button><button class="btn" type="button">Отмена</button></div>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

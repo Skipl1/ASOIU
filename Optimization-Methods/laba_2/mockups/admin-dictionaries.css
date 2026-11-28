@@ -1,0 +1,96 @@
+.dictionary-mockup {
+  background: var(--bg);
+  max-width: 1000px;
+}
+
+.dictionary-brand {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.dictionary-brand h1 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.dictionary-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+}
+
+.dictionary-screen {
+  margin-top: 16px;
+}
+
+.dictionary-mockup tr.selected td {
+  background: var(--blue-soft);
+}
+
+.dictionary-grid table {
+  min-width: 0;
+}
+
+.dictionary-grid th,
+.dictionary-grid td {
+  padding: 10px 6px;
+}
+
+.dictionary-mockup .field textarea {
+  min-height: 64px;
+}
+
+.dictionary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dictionary-hint {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.dictionary-choices {
+  border: 0;
+  margin: 0;
+  min-width: 0;
+  padding: 0;
+}
+
+.dictionary-choices legend {
+  color: var(--muted);
+  margin-bottom: 6px;
+  padding: 0;
+}
+
+.dictionary-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+  gap: 8px;
+}
+
+.dictionary-choice-grid .checkbox-row {
+  min-height: 36px;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface-muted);
+  margin: 0;
+}
+
+@media (min-width: 741px) {
+  .dictionary-mockup .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 740px) {
+  .dictionary-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -35,23 +35,23 @@
       <div class="form">
         <div class="field">
           <label for="name">Имя</label>
-          <input id="name" value="Анна" autocomplete="off">
+          <input id="name" placeholder="имя" autocomplete="off">
         </div>
         <div class="field">
           <label for="email">Электронная почта</label>
-          <input id="email" type="email" value="user.example.com" autocomplete="off">
+          <input id="email" type="email" placeholder="электронная почта" autocomplete="off">
         </div>
         <div class="field">
           <label for="password">Пароль</label>
-          <input id="password" type="password" value="demo12" autocomplete="off">
+          <input id="password" type="password" placeholder="пароль" autocomplete="off">
           <span class="field-hint">Не менее 8 символов, буквы и цифры</span>
         </div>
         <div class="field">
           <label for="password-repeat">Повтор пароля</label>
-          <input id="password-repeat" type="password" value="demo1234" autocomplete="off">
+          <input id="password-repeat" type="password" placeholder="повтор пароля" autocomplete="off">
         </div>
         <label class="checkbox-row">
-          <input type="checkbox" checked>
+          <input type="checkbox">
           <span>Согласие на обработку данных профиля</span>
         </label>
         <button class="btn primary" type="button">Зарегистрироваться</button>
@@ -66,14 +66,5 @@
       </div>
     </section>
   </main>
-  <script>
-    function showRegistrationExample() {
-      const duplicate = location.hash === "#duplicate";
-      document.getElementById("email").value = duplicate ? "user@example.com" : "user.example.com";
-      document.getElementById("password").value = duplicate ? "demo1234" : "demo12";
-    }
-    showRegistrationExample();
-    window.addEventListener("hashchange", showRegistrationExample);
-  </script>
 </body>
 </html>

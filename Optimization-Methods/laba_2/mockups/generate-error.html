@@ -49,15 +49,17 @@
                   <div class="field">
                     <label for="goal">Фитнес-ориентир</label>
                     <select id="goal">
+                      <option value="" selected>Выберите цель</option>
                       <option>Набор мышечной массы</option>
                       <option>Снижение веса</option>
-                      <option selected>Поддержание формы</option>
+                      <option>Поддержание формы</option>
                       <option>Повышение выносливости</option>
                     </select>
                   </div>
                   <div class="field">
                     <label for="variants">Количество вариантов</label>
                     <select id="variants">
+                      <option value="" selected>Выберите количество</option>
                       <option>Один вариант</option>
                       <option>Два варианта</option>
                       <option>Три варианта</option>
@@ -66,18 +68,19 @@
                   <div class="field">
                     <label for="meal-type">Приём пищи</label>
                     <select id="meal-type">
-                      <option selected>Обед</option>
+                      <option value="" selected>Выберите приём пищи</option>
                     </select>
                   </div>
                   <div class="field">
                     <label for="meal">Сколько суточной нормы калорий занимает блюдо</label>
                     <select id="meal">
-                      <option selected>Обед — 35 % суточной нормы</option>
+                      <option value="" selected>Выберите долю нормы</option>
                     </select>
                   </div>
                   <div class="field">
                     <label for="difficulty">Сложность</label>
                     <select id="difficulty">
+                      <option value="" selected>Выберите сложность</option>
                       <option>Низкая</option>
                       <option>Средняя</option>
                       <option>Высокая</option>
@@ -102,15 +105,15 @@
             <div class="message-box error" role="alert">
               <strong>Рецепт не сформирован: доступных ингредиентов недостаточно с учётом запретов</strong>
               <ul>
-                <li>После применения запретов допустимо ингредиентов: 2 (нужно не менее 3)</li>
+                <li>После проверки запретов осталось меньше трёх допустимых ингредиентов</li>
               </ul>
             </div>
             <div>
               <strong>Рекомендуемые ингредиенты для допустимого рецепта:</strong>
               <div class="pill-row">
-                <span class="tag green">Куриная грудка</span>
-                <span class="tag green">Рис белый</span>
-                <span class="tag green">Творог</span>
+                <span class="tag green">Ингредиент</span>
+                <span class="tag green">Ингредиент</span>
+                <span class="tag green">Ингредиент</span>
               </div>
             </div>
             <div class="message-box info">

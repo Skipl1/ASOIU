@@ -23,14 +23,14 @@
       <div class="panel-header"><h2>Редактирование ингредиента</h2><span>Каталог продуктов</span></div>
       <div class="panel-body form">
         <div class="form-grid">
-          <div class="field"><label for="ingredient-name">Название</label><input id="ingredient-name" value="Гранола с орехами"></div>
-          <div class="field"><label for="category">Категория</label><select id="category"><option selected>Крупы и зерновые</option></select></div>
-          <div class="field"><label for="protein">Белки на 100 г</label><input id="protein" value="9"></div>
-          <div class="field"><label for="fat">Жиры на 100 г</label><input id="fat" value="15"></div>
-          <div class="field"><label for="carbs">Углеводы на 100 г</label><input id="carbs" value="62"></div>
-          <div class="field"><label for="calories">Калорийность на 100 г</label><input id="calories" value="419"><span class="dictionary-hint">По Атуотеру: 419 ккал</span></div>
-          <div class="field"><label for="code">Код (НСИ)</label><input id="code" value="ing_granola"></div>
-          <div class="field"><label for="synonyms">Синонимы</label><input id="synonyms" value="гранола, мюсли"></div>
+          <div class="field"><label for="ingredient-name">Название</label><input id="ingredient-name" placeholder="название ингредиента"></div>
+          <div class="field"><label for="category">Категория</label><select id="category"><option value="" selected>Выберите категорию</option></select></div>
+          <div class="field"><label for="protein">Белки на 100 г</label><input id="protein" placeholder="значение, г"></div>
+          <div class="field"><label for="fat">Жиры на 100 г</label><input id="fat" placeholder="значение, г"></div>
+          <div class="field"><label for="carbs">Углеводы на 100 г</label><input id="carbs" placeholder="значение, г"></div>
+          <div class="field"><label for="calories">Калорийность на 100 г</label><input id="calories" placeholder="значение, ккал"><span class="dictionary-hint">По Атуотеру: расчётное значение</span></div>
+          <div class="field"><label for="code">Код (НСИ)</label><input id="code" placeholder="код ингредиента"></div>
+          <div class="field"><label for="synonyms">Синонимы</label><input id="synonyms" placeholder="синонимы через запятую"></div>
         </div>
         <fieldset class="dictionary-choices">
           <legend>Связанные аллергены</legend>
@@ -47,18 +47,13 @@
         <fieldset class="dictionary-choices form">
           <legend>Состав (для составного продукта)</legend>
           <div class="field"><input aria-label="Фильтр компонентов" placeholder="фильтр компонентов"></div>
-          <div class="pill-row">
-            <button class="tag purple" type="button">Овсяные хлопья ✕</button>
-            <button class="tag purple" type="button">Миндаль ✕</button>
-            <button class="tag purple" type="button">Финики сушёные ✕</button>
-          </div>
           <div class="dictionary-choice-grid">
-            <label class="checkbox-row"><input type="checkbox" checked> Овсяные хлопья</label>
-            <label class="checkbox-row"><input type="checkbox" checked> Миндаль</label>
-            <label class="checkbox-row"><input type="checkbox" checked> Финики сушёные</label>
+            <label class="checkbox-row"><input type="checkbox"> Компонент</label>
+            <label class="checkbox-row"><input type="checkbox"> Компонент</label>
+            <label class="checkbox-row"><input type="checkbox"> Компонент</label>
           </div>
         </fieldset>
-        <div class="field"><label for="composition">Описание состава</label><input id="composition" value="Овсяные хлопья, миндаль, финики"></div>
+        <div class="field"><label for="composition">Описание состава</label><input id="composition" placeholder="описание состава"></div>
         <div class="dictionary-actions"><button class="btn primary" type="button">Сохранить ингредиент</button><button class="btn" type="button">Отмена</button></div>
       </div>
     </section>
